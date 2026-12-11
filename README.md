@@ -1,6 +1,6 @@
 # Redoctrine Video Skills
 
-Koleksi 15 skill produksi video end to end — dari analisis niche/referensi
+Koleksi 16 skill produksi video end to end — dari analisis niche/referensi
 sampai naskah, template, produksi, dan QC — tanpa improvisasi antar tahap.
 
 Pintu masuk: **`skills/redoctrine-video/`** (orchestrator). Ia mengatur
@@ -24,6 +24,7 @@ tahap dan gerbang yang ditunjuk orchestrator.
 |---|---|---|
 | [redoctrine-video](skills/redoctrine-video/) | 0.1.0 | **Orchestrator** — penghubung end-to-end semua skill di bawah |
 | [map-timeline](skills/map-timeline/) | 0.1.0 | Episode dokumenter peta-timeline dunia (satu tahun jangkar + rentang) |
+| [explainer-kode](skills/explainer-kode/) | 0.1.0 | Dokumenter/explainer 16:9 ala channel besar, visual 100% dari kode (gaya peta-data / case-file), disinkron ke VO |
 | [script-forge](skills/script-forge/) | 2.3.2 | Membentuk naskah terkunci (naskah bersih untuk TTS) |
 | [story-and-shots](skills/story-and-shots/) | — | Perencanaan shot: beat, shot list, storyboard, gerbang produksi |
 | [video-prompt-craft](skills/video-prompt-craft/) | — | Meracik prompt video/still |
@@ -52,6 +53,9 @@ dan `scripts/` bila ada). Untuk produksi video penuh, ikuti
 - `redoctrine-video` v0.1.0 — belum pernah menjalankan satu produksi pun.
 - `map-timeline` v0.1.0 (DRAFT) — pilot "The World When Constantinople
   Fell (1198–1210)" sedang dibangun dengan skill ini.
+- `explainer-kode` v0.1.0 (DRAFT) — ditambahkan di Re-documenter 2026-12-11:
+  renderer kode dua gaya (peta-data, case-file) + sinkron VO; teruji pada dua
+  film contoh, belum pada produksi nyata.
 - Repo tunggal per skill yang terbit lebih dulu (`map-timeline`,
   `script-forge`, `story-and-shots`, `video-analyzer`, `video-creator`,
   `footage-finder`) dibiarkan apa adanya; monorepo ini adalah rumah

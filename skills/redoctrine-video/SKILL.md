@@ -7,7 +7,7 @@ description: Orchestrator video end to end Redoctrine — urutan pipeline terkun
 
 Skill mandiri yang menghubungkan semua skill video end to end — dari analisis niche/referensi sampai produksi dan QC — **tanpa improvisasi antar tahap**. Setiap tahap mengonsumsi keluaran TERKUNCI tahap sebelumnya, dan hanya melanjutkan bila gerbang keluarnya lolos.
 
-- **Status:** v0.1.0 [T] — belum pernah menjalankan produksi. Fondasi: 14 skill yang sudah direview Opus dan diperbaiki (lihat `references/daftar-skill.md`).
+- **Status:** v0.1.0 [T] — belum pernah menjalankan produksi. Fondasi: 14 skill yang sudah direview Opus dan diperbaiki, plus `explainer-kode` v0.1.0 [T] yang ditambahkan 2026-12-11 dan belum direview (lihat `references/daftar-skill.md`).
 - **Nama konsep:** Skipper menamai skill gabungan/orchestration ini **"Redoctrine video skill"** (id: `redoctrine-video`) — rancangan #15 (KEPUTUSAN Skipper 2026-12-06). Goal internal: `pipeline-skill` (goal_f8d3ef1b979e).
 - **Bentuk:** satu inti (`SKILL.md`) + berkas referensi terpisah — mengikuti usul rancangan #14. Spesifikasi template TIDAK diduplikasi di sini; masing-masing hidup di skill pemiliknya.
 
@@ -58,6 +58,8 @@ Urutan ini dikoreksi langsung oleh Skipper (rancangan §1). Versi sebelumnya "po
 
 **Catatan tahap 5f:** bila tanpa dialog tokoh, lembar suara = `{narator: Helio, terkunci per seri}` dicatat di G-SCRIPT-IN — tidak perlu casting-suara.
 
+**Catatan tahap 3–8 (explainer-kode):** story-and-shots menulis `plan.json` explainer-kode (bukan `shot_plan.json` Lane A) — blok explainer-kode di story-and-shots; G-GAYA (still per tipe adegan, disetujui user) wajib sebelum VO dirakit ke render penuh; perakitan oleh `explainer-kode/scripts/render.py` (renderer PIL, tanpa headless browser), BUKAN `render-video`; QC berkas final = G-AUTO video-creator §3 + tiga lapis G4, bukan laporan render. Subtitle (§9 butir 4) tetap wajib: SRT/VTT dari naskah lewat video-creator A5; renderer explainer-kode tidak membakar subtitle.
+
 **Catatan tahap 8 (map-timeline):** perakitan episode map-timeline TIDAK lewat `k9_tools project`/`render.py` dan TIDAK lewat `render-video` — frame di-composite satu pass oleh renderer PIL proyek (`proyek-pilot/peta/render_90s_v4.py` + `build_audio_v4.py`); `scripts/concat.py` hanya menyambung render segmen yang codec/ukuran/fps/pix_fmt-nya sama. `render-video` adalah **STUB** untuk map-timeline (`chunk_render.py` tidak merender apa pun; `qc_verifier.py` hanya membandingkan durasi lalu mencetak "ALL CRITICAL CHECKS PASSED" tanpa mengukur apa pun) — keluarannya BUKAN bukti QC dan tidak boleh dikutip sebagai lulus. QC eksekusi map-timeline adalah G-AUTO `video-creator` §3 pada berkas final; cek G-AUTO yang butuh `project.json` dan tidak punya input di jalur ini dilaporkan **TIDAK TERUKUR, bukan PASS**.
 
 ## §3 Katalog gerbang
@@ -107,8 +109,10 @@ Gerbang internal tahap (bukan gerbang orchestrator, tetapi mengikat di dalam tah
 | DOKUMENTER | Peraliya (v2 final, −16,14 LUFS) | `video-creator` Lane A + `footage-finder` |
 | STICKMAN | Oscar Darmawan (sheet v4 terkunci) | `stickman-by-richy` (di luar bundel ini — lihat §11) |
 | MAP-TIMELINE (engine) | Pilot 1204 (naskah v3.2 G2 LOLOS, VO v3.2 disetujui) | `map-timeline` — kode merakit piksel+audio |
+| EXPLAINER-KODE (engine) [T] | Belum ada produksi; hanya 2 film contoh di `explainer-kode/contoh/` (2026-12-11) | `explainer-kode` — dokumenter 16:9 ala channel explainer besar, gaya `peta-data` atau `case-file`, kode merakit piksel+audio |
 
 3. **Template engine map-timeline:** kode merakit piksel + audio; agen menulis/mengedit data + membaca laporan QC, bukan merakit video manual (keputusan Opus engine 2026-12-08). Sumber kebenaran: **`project.json` / `shot_plan.json` / `assets.json` + `format/v6.4.json`** (skema dari konsultasi Opus engine; map-timeline SKILL.md sendiri hanya menyebut `shot_plan.json`, `vo-manifest.json`, `format/v6.4.json`, dan `assets.json` sebagai tempat `onset_s` — lihat §11). Renderer v4 TERKUNCI = Python/PIL + proyeksi Robinson hand-coded, tanpa D3/Leaflet/tile, tanpa server; mesin frame memadukan lapisan render per frame pada 30 fps; GeoJSON tidak diproyeksikan ulang per frame; BUKAN video generatif — nol kredit AI video.
+3a. **Template engine explainer-kode [T]:** seperti map-timeline, kode merakit piksel + audio dari `plan.json` (kontrak: `explainer-kode/references/kontrak-plan.md`); durasi adegan hanya dari `vo-manifest.json` lewat `align.py`. Satu film = satu gaya (explainer-kode L2). Masih [T]: bukan "template terbukti" sampai satu produksi lolos G5; dipilih di tahap 3 bila naskah berbentuk ekspositori/kasus dan visualnya grafis (peta, angka, bukti), bukan footage.
 4. **Template baru** lahir dari produksi berikutnya dan ditambahkan sebagai berkas baru tanpa operasi ke inti (rancangan #14). Template tidak pernah dirancang dari pool lalu diuji (rancangan #8).
 
 ## §6 Limit controlling — SEBELUM delegasi, pool-wide

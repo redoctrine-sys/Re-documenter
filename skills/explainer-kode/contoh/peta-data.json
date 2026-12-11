@@ -1,0 +1,22 @@
+{
+  "versi": "1.0",
+  "meta": {"judul": "Contoh gaya peta-data", "gaya": "peta-data", "format": "16:9", "fps": 30},
+  "adegan": [
+    {"id": "s01", "tipe": "judul_bab", "durasi": 3.0, "nomor": "Bab 1", "judul": "The Strait"},
+    {"id": "s02", "tipe": "peta_sorot", "durasi": 5.0, "peta": {"uji_gaya": true, "tampilan": "satelit", "seed": 11, "miring": true},
+     "fokus": [0.55, 0.5], "titik": [0.5, 0.52], "radius": 250,
+     "angka": {"nilai": 10, "awalan": "$", "akhiran": " trillion", "ukuran": 120},
+     "label": "Lembaga Contoh", "sumber": "CONTOH, bukan data nyata"},
+    {"id": "s03", "tipe": "peta_rute", "durasi": 5.0, "peta": {"uji_gaya": true, "tampilan": "atlas", "seed": 4},
+     "titik": [{"xy": [0.25, 0.65], "nama": "Pelabuhan A"}, {"xy": [0.55, 0.35], "nama": "Selat"}, {"xy": [0.8, 0.55], "nama": "Pelabuhan B"}],
+     "sumber": "CONTOH, bukan data nyata"},
+    {"id": "s04", "tipe": "angka_besar", "durasi": 4.0, "atas": "Setiap tahun melewati selat ini", "angka": {"nilai": 48, "akhiran": "%"},
+     "bawah": "kapal kontainer dunia", "sumber": "CONTOH, bukan data nyata"},
+    {"id": "s05", "tipe": "grafik_garis", "durasi": 5.0, "judul": "Nilai perdagangan (contoh)", "akhiran": "T",
+     "data": [["2000", 1.2], ["2005", 2.0], ["2010", 3.1], ["2015", 4.4], ["2020", 6.8], ["2025", 9.6]],
+     "y_min": 0, "y_max": 10, "sumber": "CONTOH, bukan data nyata"},
+    {"id": "s06", "tipe": "kutipan_sorot", "durasi": 5.0, "teks": "Whoever controls this narrow stretch of water controls the most valuable trade route on Earth.",
+     "sorot": ["controls", "valuable"], "atribusi": "naskah contoh"},
+    {"id": "s07", "tipe": "foto_belah", "durasi": 4.0, "foto": [{"keterangan": "1950"}, {"keterangan": "2025"}]}
+  ]
+}

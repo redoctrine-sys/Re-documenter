@@ -18,10 +18,12 @@
 | 12 | video-analyzer | 3.9.1 | `custom-skills/video-analyzer` | Bedah video jadi berlapis; salah satu dari tiga lapis G4; mode banding |
 | 13 | video-qa | tanpa versi | `universal-video-skills/skills/video-qa` | QC per shot (ship/fix/cut); salah satu dari tiga lapis G4; catatan ≠ lulus |
 | 14 | review_kontinuitas | tanpa versi | `custom-skills/review_kontinuitas` | Kewajaran isi frame vs cerita/fakta/shot bersaudara; salah satu dari tiga lapis G4 |
+| 15 | explainer-kode | 0.1.0 (DRAFT, belum direview) | `skills/explainer-kode` (Re-documenter) | Dokumenter 16:9 ala channel explainer besar, visual 100% kode; gaya peta-data / case-file; `plan.json` + `align.py` (durasi dari vo-manifest) + `render.py`; gerbang G-GAYA, G-RENDER |
 
 ## Catatan
 
-- **Satu-satunya versi terkonfirmasi lewat berkas VERSION:** map-timeline 0.1.0, script-forge 2.3.2, produksi-vo 0.2.0, video-analyzer 3.9.1. footage-finder v0.5 hanya dari header SKILL.md.
+- **explainer-kode** ditambahkan 2026-12-11 di repo Re-documenter, di luar 14 skill yang direview; perlakukan sebagai [T].
+- **Satu-satunya versi terkonfirmasi lewat berkas VERSION:** explainer-kode 0.1.0, map-timeline 0.1.0, script-forge 2.3.2, produksi-vo 0.2.0, video-analyzer 3.9.1. footage-finder v0.5 hanya dari header SKILL.md.
 - **Diskrepansi produksi-vo:** berkas VERSION 0.2.0, isi SKILL.md sudah menyebut v0.3.0 (§12). Pakai isi SKILL.md sebagai acuan.
 - **Diskrepansi footage-finder:** deskripsi skill masih "v0.4", header SKILL.md berkata v0.5. Pakai header sebagai acuan.
 - **Rantai gerbang video-creator di atas adalah rantai skill itu sendiri.** Di pipeline redoctrine-video: **G-HUMAN = G5** (hanya sesudah G4) dan **G-BIAYA menyamping** (wajib sebelum panggilan berbayar pertama di tahap mana pun) — SKILL.md §3.

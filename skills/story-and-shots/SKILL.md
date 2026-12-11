@@ -44,6 +44,17 @@ Output is a single `shot_plan.json` contract, gated by
 `scripts/rencana_cek.py` (`lint` must pass before footage-finder sees it).
 Worked example: `references/contoh-st-helens.md`.
 
+### Documentary mode for explainer-kode — [T] (2026-12-11)
+
+Bila produksi memakai skill `explainer-kode`, rencananya adalah **`plan.json` explainer-kode** (kontrak: `explainer-kode/references/kontrak-plan.md`), bukan `shot_plan.json` Lane A; `rencana_cek.py` tidak memeriksanya — lint-nya `explainer-kode/scripts/render.py --cek`. Yang tetap berlaku dari mode dokumenter ini: beat dulu baru adegan, satu perubahan visual per informasi baru, lokasi → peta, perangkat berulang kembali dengan kemajuan.
+
+- **Gaya dipilih sekali per film** (`meta.gaya` = `peta-data` atau `case-file`, explainer-kode L2) dari bedah referensi tahap 1 — catat alasannya di `meta.catatan`.
+- **Tiap beat → satu tipe adegan** dari katalog explainer-kode §4 dan pemetaan di `explainer-kode/references/tata-bahasa-adegan.md` §4. Adegan mengikat ID baris naskah lewat `baris` (wajib untuk master); `napas` untuk detik tanpa narasi yang memang dirancang.
+- **Durasi di rencana adalah ESTIMASI** sampai `align.py --manifest` mengisinya dari `vo-manifest.json`; jangan menulis detik final di sini.
+- **Teks layar** (angka, label, tag, kutipan, `sumber`) pemiliknya skill ini, sama seperti teks rel/panel map-timeline: tidak ada fakta di layar yang tidak ada di baris naskah sumbernya; setiap angka/grafik membawa `sumber` yang sama dengan sumber naskah.
+- **Peta** = `peta.geojson` nyata + `bbox`; `peta.uji_gaya` hanya untuk still G-GAYA.
+- **Gerbang:** G3 (rencana) lalu **G-GAYA** (still satu per tipe adegan, disetujui user) sebelum render penuh.
+
 ### Documentary mode for map-timeline ("World When") — MENGIKAT (2026-12-08)
 
 Bila produksi memakai skill `map-timeline`, aturan map-timeline §0 L1–L13, §4, §5, dan §6 **mengalahkan** aturan umum mode ini bila bertentangan. Angka di butir-butir di bawah adalah RINGKASAN; bila berbeda dengan map-timeline, map-timeline yang berlaku dan ringkasan ini dianggap basi:

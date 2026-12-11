@@ -43,6 +43,13 @@ python scripts/chunk_render.py --project ./ --preset preview --fps 30 --scale 0.
 python scripts/chunk_render.py --project ./ --preset production --fps 60 --width 1080 --height 1920 --crf 17
 ```
 
+### Explainer-kode — JANGAN render atau QC lewat skill ini
+Dokumenter `explainer-kode` dirender oleh renderernya sendiri
+(`skills/explainer-kode/scripts/render.py`, Python/PIL → ffmpeg, frame
+deterministik, chunk paralel per adegan). Alasan sama dengan map-timeline
+di bawah: skrip di skill ini STUB, dan laporan qc_verifier.py bukan bukti
+QC. QC berkas final explainer-kode = G-AUTO video-creator §3 + G4.
+
 ### Map-timeline (World When) — JANGAN render atau QC lewat skill ini
 Status 2026-12-08: `scripts/chunk_render.py` dan `scripts/qc_verifier.py`
 adalah STUB. chunk_render tidak merender apa pun dan tidak mengenal

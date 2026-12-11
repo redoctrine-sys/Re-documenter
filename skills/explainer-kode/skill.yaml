@@ -1,0 +1,5 @@
+name: "explainer-kode"
+title: "Dokumenter Explainer dari Kode"
+description: "Produce a 16:9 documentary/explainer film whose visuals are 100% drawn by code (no AI images, no stock) in one of two locked styles — peta-data (relief/satellite maps, dashed focus circles, big sourced numbers, charts, word highlights, in the manner of big explainer channels) or case-file (paper cut-out collage, halftone, FIG tags, polaroids, red string, ransom-note numbers for true-case stories). Topic to sourced script to measured VO to scenes synced to the VO to MP4. Use when asked for a documentary or explainer video in the style of big YouTube explainer channels rendered from code; not for map-timeline episodes."
+category: "Work and knowledge"
+include_in_prompt: false

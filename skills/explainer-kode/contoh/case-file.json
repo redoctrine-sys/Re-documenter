@@ -1,0 +1,18 @@
+{
+  "versi": "1.0",
+  "meta": {"judul": "Contoh gaya case file", "gaya": "case-file", "format": "16:9", "fps": 30},
+  "adegan": [
+    {"id": "c01", "tipe": "berkas_judul", "durasi": 4.0, "judul": "The Vanishing", "sub": "CASE NO. 0417", "nomor_berkas": "FILE 001",
+     "stempel": "UNSOLVED", "fig": {"nomor": "FIG. 01", "judul": "The file"}},
+    {"id": "c02", "tipe": "potongan_objek", "durasi": 5.0, "hujan": true,
+     "awan": [{"xy": [0.22, 0.12], "lebar": 460}, {"xy": [0.88, 0.16], "lebar": 380}],
+     "objek": {"bentuk": "pesawat", "lebar": 720, "rasio": 0.32}, "dari": [0.12, 0.85], "ke": [0.58, 0.48],
+     "fig": {"nomor": "FIG. 04", "judul": "Seattle"}},
+    {"id": "c03", "tipe": "papan_bukti", "durasi": 6.0,
+     "bukti": [{"xy": [0.2, 0.35], "label": "SUSPECT"}, {"xy": [0.5, 0.62], "label": "TICKET"}, {"xy": [0.8, 0.33], "label": "MONEY"}],
+     "fig": {"nomor": "FIG. 07", "judul": "Evidence"}},
+    {"id": "c04", "tipe": "angka_tebusan", "durasi": 4.0, "teks": "$200,000", "bawah": "in unmarked twenty-dollar bills"},
+    {"id": "c05", "tipe": "kartu_fig", "durasi": 6.0, "nomor": "FIG. 09", "judul": "What we know",
+     "isi": "One passenger. One briefcase. A note handed to the flight attendant at 3:00 PM."}
+  ]
+}
