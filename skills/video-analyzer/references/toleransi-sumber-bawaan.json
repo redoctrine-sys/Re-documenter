@@ -1,0 +1,26 @@
+{
+ "catatan_kalibrasi_cek": "Kandidat footage dinilai sebagaimana akan disajikan — dinormalisasi ke penyajian target (kecerahan/saturasi acuan spesifikasi), BUKAN dari berkas mentah. Bukti uji K-minimal 2026-12-02: sebuah dokumen arsip sebagai aset mentah ber-cerah 202,7 melawan target penyajian final 66,6 (selisih 136,1, jauh di luar ambang ±20%), dan sebuah foto arsip meleset saturasi 0,18 di atas pita (kandidat 12,9 vs target 10,6) — padahal keduanya aset yang benar-benar terpilih di produksi acuan ujinya; cek dari berkas mentah menolak aset yang benar secara sistematis.",
+ "cerah_lantai_absolut": 5.0,
+ "cerah_toleransi_pct": 20,
+ "jarak_palet_maks": 12.0,
+ "keterangan": "Toleransi Lapis K (keputusan_sumber.py) untuk vonis kecocokan kandidat footage di G-FOOTAGE. Angka TIDAK berubah dari taksiran awal [T]; statusnya naik menjadi baku kerja — diratifikasi Owner 2026-12-02 lewat perintah eksekusi menyeluruh — dan tetap dapat direvisi. Kalibrasi dari produksi nyata tetap berjalan. Timpa per produksi lewat opsi --toleransi; ubah bawaan di berkas ini DAN di references/visual-dalam.md bagian Lapis K, catat tanggal + alasannya.",
+ "komposisi_harus": "sama_atau_setara",
+ "sat_lantai_absolut": 2.0,
+ "sat_toleransi_pct": 20,
+ "satuan": {
+  "cerah_lantai_absolut": "[T] lantai absolut ambang kecerahan (satuan signalstats 0-255): ambang berlaku = maks(pita relatif, lantai). Konstruksi analog saturasi: 5,0 = pita relatif pada cerah 25 (±2% skala penuh) — hanya melebarkan pita untuk target sangat gelap. Ditambahkan 2026-12-03 (perbaikan T5 review Sonnet).",
+  "cerah_toleransi_pct": "± persen relatif terhadap cerah_rata target (skala signalstats 0-255) Ambang efektif tunduk pada cerah_lantai_absolut.",
+  "jarak_palet_maks": "ΔE76 (CIELAB) antara warna dominan kandidat dan warna target terdekat di palet_target",
+  "komposisi_harus": "kelas komposisi kandidat sama, atau setara menurut tabel kesetaraan di references/visual-dalam.md; target 'campuran' menerima kelas apa pun",
+  "sat_lantai_absolut": "[T] lantai absolut ambang saturasi (satuan signalstats 0-255): ambang berlaku = maks(pita relatif, lantai). Dasar: pita ±20% menyempit < ±1 satuan pada bahan desaturasi (44/76 shot Fern bersat < 5; deviasi sampling teramati still-vs-rerata-shot 1,0 satuan). 2,0 = 2x deviasi itu dan = pita relatif tepat pada sat 10 — hanya melebarkan pita di wilayah desaturasi. Ditambahkan 2026-12-03 (perbaikan T5 review Sonnet).",
+  "sat_toleransi_pct": "± persen relatif terhadap sat_rata target (skala signalstats 0-255, lintasan ukur yang sama) Ambang efektif tunduk pada sat_lantai_absolut.",
+  "skor_komposisi_min_delta": "skor_komposisi_min spesifikasi = skor median pola acuan dikurangi delta ini (lantai 0)",
+  "jangkar_jarak_palet_maks": "[T] cap ΔE76 mode --target jangkar: jarak warna dominan kandidat ke warna agregat terdekat dari SELURUH palet agregat terekam (top-5; top-3 lama hanya mencakup 77,5% piksel video acuan uji). Mode shot tetap memakai jarak_palet_maks 12,0. Dikalibrasi terhadap himpunan yang diterima Owner 2026-12-03 (19 aset Commons final recreate): selisih palet teramati terbesar pada aset diterima = 16,13 (top-5); 20,0 memberi ruang di atasnya tanpa menempel pas ke data.",
+  "jangkar_faktor_sebar": "[T] pengali IQR antar-shot acuan untuk ambang sat/cerah mode --target jangkar: ambang berlaku = maks(pita relatif, lantai absolut, faktor x IQR). 1,0 = satu lebar sebaran tengah distribusi acuan; faktor terkecil yang membuat gerbang sependapat dengan penerimaan Owner pada seluruh entri nada himpunan kalibrasi (sat: selisih maks 3,65 vs pita 5,95; cerah: 59,0 vs 84,83 — video acuan bimodal, rentang cerah shotnya sendiri 34,9–208,0). Dikalibrasi terhadap himpunan yang diterima Owner 2026-12-03."
+ },
+ "skor_komposisi_min_delta": 15,
+ "status": "baku kerja — diratifikasi Owner 2026-12-02 (perintah eksekusi menyeluruh); tetap dapat direvisi",
+ "jangkar_jarak_palet_maks": 20.0,
+ "jangkar_faktor_sebar": 1.0,
+ "catatan_kalibrasi_2026_12_03": "Kalibrasi ulang gerbang D3 (tindak lanjut T5 re-skor Sonnet) terhadap 19 aset Commons final recreate Tambora — himpunan yang tonalitasnya DITERIMA mata Owner (vonis G-HUMAN 2026-12-03); kandidat diukur ulang STANDAR, kedalaman sama dengan acuan. Kesepakatan SEBELUM: mode shot 3 LOLOS/10 GAGAL/6 TIDAK BERLAKU; mode jangkar 1 LOLOS/12 GAGAL/6 TIDAK BERLAKU (jangkar hanya meloloskan 1/13 yang diputuskan). SESUDAH: mode jangkar 11 LOLOS/2 GAGAL/6 TIDAK BERLAKU — 11/11 entri yang kegagalannya murni NADA kini lolos; 2 GAGAL sisa adalah kegagalan ISI (objek wajib 'building' tidak hadir pada seg12/S07-a dan seg53/S31-b) yang menurut perintah kalibrasi HARUS tetap GAGAL. Yang berubah: (1) palet jangkar top-3 -> top-5 + cap sendiri jangkar_jarak_palet_maks 20,0; (2) suku sebaran jangkar_faktor_sebar 1,0 x IQR. Yang TIDAK berubah dan alasannya: lantai absolut (sat 2,0/cerah 5,0) — simulasi grid menunjukkan menaikkan lantai sampai 8/20 tidak mengubah satu pun vonis pada himpunan ini (kegagalan mode shot didominasi palet + cerah relatif terhadap shot lama yang menyimpang, wilayah mode jangkar); mode shot seluruhnya (target shot menyimpang memang bukan tambatan yang sah — itulah alasan mode jangkar ada). Angka baru berlabel [T]: dikalibrasi terhadap himpunan yang diterima Owner 2026-12-03, BUKAN bagian dari ratifikasi D3 2026-12-02."
+}

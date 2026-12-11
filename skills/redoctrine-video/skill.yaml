@@ -1,0 +1,5 @@
+name: "redoctrine-video"
+title: "Redoctrine Video Skill — Orchestrator Pipeline"
+description: "Connect all video skills end to end — from niche/reference analysis through script, template, tool choice, production, and QC — without improvisation between stages. One locked pipeline order, one handoff contract per stage, limit controlling before delegation, and a v1-only QC flow."
+category: "Work and knowledge"
+include_in_prompt: false

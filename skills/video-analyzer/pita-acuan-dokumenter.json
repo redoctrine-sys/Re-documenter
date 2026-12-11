@@ -1,0 +1,158 @@
+[
+  {
+    "metrik": "wpm",
+    "min": 133,
+    "maks": 164,
+    "n_video": 3,
+    "sumber": [
+      "workspace/kritik-fern-vs-kita-20261202.md (tabel b, korpus Fern; diukur/dihimpun 2026-12-02)",
+      "workspace/goals/juliane-fern-style-documentary/files/analisis-fern-pilot-hijack.md (2026-12-02)",
+      "workspace/goals/juliane-fern-style-documentary/files/analisis-fern-trump-shooting.md (2026-12-02)",
+      "workspace/goals/juliane-fern-style-documentary/files/analisis-fern-kids-hacked-cia.md (2026-12-02)"
+    ],
+    "label": "terukur"
+  },
+  {
+    "metrik": "cpm",
+    "min": 6.3,
+    "maks": 14.52,
+    "n_video": 4,
+    "sumber": [
+      "workspace/kritik-fern-vs-kita-20261202.md (tabel b, korpus Fern; diukur/dihimpun 2026-12-02)",
+      "workspace/dokumenter-st-helens/referensi/kerja-jh/scenes.csv (Johnny Harris 'Why Are There Two Congos', 470 shot; diukur 2026-12-03)"
+    ],
+    "label": "terukur"
+  },
+  {
+    "metrik": "p50_shot_s",
+    "min": 2.52,
+    "maks": 4.46,
+    "n_video": 4,
+    "sumber": [
+      "workspace/kritik-fern-vs-kita-20261202.md (tabel b, korpus Fern; diukur/dihimpun 2026-12-02) — baris 'jeda median antar-shot'",
+      "workspace/dokumenter-st-helens/referensi/kerja-jh/scenes.csv (Johnny Harris 'Why Are There Two Congos', 470 shot; diukur 2026-12-03)"
+    ],
+    "label": "terukur"
+  },
+  {
+    "metrik": "p10_shot_s",
+    "min": 1.0,
+    "maks": 1.0,
+    "n_video": 1,
+    "sumber": [
+      "workspace/dokumenter-st-helens/referensi/kerja-jh/scenes.csv (Johnny Harris 'Why Are There Two Congos', 470 shot; diukur 2026-12-03)"
+    ],
+    "label": "T"
+  },
+  {
+    "metrik": "p90_shot_s",
+    "min": 7.55,
+    "maks": 7.55,
+    "n_video": 1,
+    "sumber": [
+      "workspace/dokumenter-st-helens/referensi/kerja-jh/scenes.csv (Johnny Harris 'Why Are There Two Congos', 470 shot; diukur 2026-12-03)"
+    ],
+    "label": "T"
+  },
+  {
+    "metrik": "shot_sub1_jumlah",
+    "min": 19,
+    "maks": 76,
+    "n_video": 3,
+    "sumber": [
+      "workspace/kritik-fern-vs-kita-20261202.md (tabel b, korpus Fern; diukur/dihimpun 2026-12-02) — Pilot 19, CIA 76 (Trump tanpa hitungan <1 dtk)",
+      "workspace/dokumenter-st-helens/referensi/kerja-jh/scenes.csv (Johnny Harris 'Why Are There Two Congos', 470 shot; diukur 2026-12-03) — 46"
+    ],
+    "label": "terukur"
+  },
+  {
+    "metrik": "shot_ge10_jumlah",
+    "min": 24,
+    "maks": 31,
+    "n_video": 2,
+    "sumber": [
+      "workspace/kritik-fern-vs-kita-20261202.md (tabel b, korpus Fern; diukur/dihimpun 2026-12-02) — CIA 31 (dua Fern lain tanpa hitungan)",
+      "workspace/dokumenter-st-helens/referensi/kerja-jh/scenes.csv (Johnny Harris 'Why Are There Two Congos', 470 shot; diukur 2026-12-03) — 24"
+    ],
+    "label": "T"
+  },
+  {
+    "metrik": "hold_terpanjang_s",
+    "min": 28.6,
+    "maks": 115.3,
+    "n_video": 4,
+    "sumber": [
+      "workspace/kritik-fern-vs-kita-20261202.md (tabel b, korpus Fern; diukur/dihimpun 2026-12-02)",
+      "workspace/dokumenter-st-helens/referensi/kerja-jh/scenes.csv (Johnny Harris 'Why Are There Two Congos', 470 shot; diukur 2026-12-03) — 98.29"
+    ],
+    "label": "terukur"
+  },
+  {
+    "metrik": "jeda_hening_ge15_jumlah",
+    "min": 1,
+    "maks": 3,
+    "n_video": 3,
+    "sumber": [
+      "workspace/kritik-fern-vs-kita-20261202.md (tabel b, korpus Fern; diukur/dihimpun 2026-12-02) — jeda hening >=1,5 dtk struktural per video Fern: 3, 1, 2"
+    ],
+    "label": "terukur"
+  },
+  {
+    "metrik": "lufs_i",
+    "min": -18.88,
+    "maks": -14.18,
+    "n_video": 3,
+    "sumber": [
+      "workspace/kritik-fern-vs-kita-20261202.md (tabel b, korpus Fern; diukur/dihimpun 2026-12-02) — dari salinan analisis Fern (bukan master)"
+    ],
+    "label": "terukur"
+  },
+  {
+    "metrik": "tp_dbtp",
+    "min": null,
+    "maks": null,
+    "n_video": 0,
+    "sumber": [],
+    "label": "TIDAK ADA DATA"
+  },
+  {
+    "metrik": "pct_durasi_gerak_isi",
+    "min": null,
+    "maks": null,
+    "n_video": 0,
+    "sumber": [],
+    "label": "TIDAK ADA DATA"
+  },
+  {
+    "metrik": "pct_durasi_kartu_grafik",
+    "min": null,
+    "maks": null,
+    "n_video": 0,
+    "sumber": [],
+    "label": "TIDAK ADA DATA"
+  },
+  {
+    "metrik": "detik_teks_per_menit",
+    "min": null,
+    "maks": null,
+    "n_video": 0,
+    "sumber": [],
+    "label": "TIDAK ADA DATA"
+  },
+  {
+    "metrik": "sfx_per_menit",
+    "min": null,
+    "maks": null,
+    "n_video": 0,
+    "sumber": [],
+    "label": "TIDAK ADA DATA"
+  },
+  {
+    "metrik": "pct_durasi_bermusik",
+    "min": null,
+    "maks": null,
+    "n_video": 0,
+    "sumber": [],
+    "label": "TIDAK ADA DATA"
+  }
+]

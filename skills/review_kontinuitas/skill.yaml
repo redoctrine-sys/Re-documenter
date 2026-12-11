@@ -1,0 +1,5 @@
+name: "review_kontinuitas"
+title: "Review Kontinuitas"
+description: "Periksa kewajaran isi frame hasil generate terhadap cerita, lembar fakta, dan shot bersaudara: seragam dan usia figuran, sizing relatif (lineup check), kondisi lingkungan, kebocoran aksesoris khas, register render dunia, dan teks karangan generator. Juga lapis QC v1 episode map-timeline (World When): satu gaya gambar panel Delacroix, peta v4 (border, warna event menurut waktu), layout v6.4, anakronisme still panel. Dipakai sebelum perakitan, melengkapi audit piksel dan gerbang konsistensi karakter."
+category: "Creative and media"
+include_in_prompt: true
